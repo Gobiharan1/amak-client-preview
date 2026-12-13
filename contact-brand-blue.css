@@ -1,0 +1,7 @@
+/* Color-only override. Primary blue sampled from the original AMAK logo: RGB(1,33,58). */
+body.ref-contact{--ref-blue:#01213a;--ref-ink:#01213a}
+.ref-contact .ref-contact-hero{background:radial-gradient(ellipse at 38% 0,#205b88 0,#01213a 48%,#010f1c 100%)}
+.ref-contact .ref-contact-hero>.ref-eyebrow{color:#d4e6f3}.ref-contact .ref-contact-intro{color:#c9dfef}
+.ref-contact .ref-contact-panel{background:#01213a}.ref-contact .ref-contact-panel:after{background:linear-gradient(180deg,#01213a05 20%,#01213a8a 48%,#01213af5 85%)}
+.ref-contact .ref-contact-panel p{color:#d2e6f3}.ref-contact #request-quote{background:#edf3f8}.ref-contact #request-quote .enquiry-form button{background:#01213a}.ref-contact #request-quote>h2{color:#01213a}
+.ref-contact .ref-section-body table th{background:#f0f4f8}.ref-contact>.island-last-call{background:linear-gradient(#01213ac7,#010f1cde),url('/amak-client-preview/assets/hero-coast-fishing-1920.jpg') center/cover}.ref-contact>.island-footer{background:#01213a}
