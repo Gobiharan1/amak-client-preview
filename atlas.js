@@ -47,7 +47,15 @@
 
   const menus = [...document.querySelectorAll('.atlas-menu,.quick-directory,.chapter-menu')];
   for (const menu of menus) {
-    const trigger = menu.querySelector('summary');
+    const trigger = menu.querySelector(':scope > summary');
+    if (!trigger) continue;
+    // Keep the inner-page trigger in charge of both opening and closing.
+    if (menu.matches('.atlas-menu')) {
+      trigger.addEventListener('click', event => {
+        event.preventDefault();
+        menu.open = !menu.open;
+      });
+    }
     menu.addEventListener('toggle', () => {
       if (menu.open) menus.filter(other => other !== menu).forEach(other => other.open = false);
     });

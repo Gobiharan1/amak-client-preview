@@ -3,8 +3,8 @@
 @font-face{font-family:DMSans;src:url('/amak-client-preview/assets/fonts/dm-sans.woff2') format('woff2');font-display:swap;font-weight:100 1000}
 .atlas-inner,.atlas,.island-home {
   --navy:#01213a;
-  --night:#081c29;
-  --deep:#061824;
+  --night:#102737;
+  --deep:#0d2231;
   --amber:#f5be59;
   --bronze:#85520b;
   --paper:#f7f8f6;
@@ -156,7 +156,7 @@ body.atlas-inner{margin:0;background:var(--paper);max-width:none}
 .atlas .scene-select button[aria-pressed=true] span:first-child{font-size:2.7rem;color:var(--amber)}
 .atlas .scene-select button[aria-pressed=true]::after{width:3rem;background:var(--amber);height:2px}
 .atlas-catalogue .atlas-cover+.category-strip,.atlas-catalogue .category-strip{background:var(--night)}
-.atlas-catalogue .atlas-cover:not(.collection-cover) .cover-images::after{background:linear-gradient(180deg,#061824bb,transparent 43%,#081c29),linear-gradient(90deg,#061827d9 0%,#07202f33 97%)}
+.atlas-catalogue .atlas-cover:not(.collection-cover) .cover-images::after{background:linear-gradient(180deg,#061824bb,transparent 43%,var(--night)),linear-gradient(90deg,#061827d9 0%,#07202f33 97%)}
 .atlas .category-strip,.atlas .contact-options>div{display:flex;gap:0;align-items:stretch;justify-content:space-between;padding-block:1.95rem 2.3rem;position:relative}
 .atlas .category-strip{color:#fff;--highlight:var(--amber)}
 .atlas-catalogue .category-strip{width:100%;padding-inline:max(6%,calc((100% - 83rem) / 2))}
@@ -348,7 +348,7 @@ body.atlas-inner{margin:0;background:var(--paper);max-width:none}
 
 /* Print-like journey posters. Each card is a single link in either layout. */
 .atlas .atlas-feature,.atlas .atlas-shelf,.atlas .journal-guides,.atlas .atlas-regions,.atlas .festival-options{padding-block:var(--section)}
-.atlas .atlas-feature{padding-bottom:1rem;background:linear-gradient(#081c29,#061b29)}
+.atlas .atlas-feature{padding-bottom:1rem;background:linear-gradient(var(--night),#0e2534)}
 .atlas .feature-head,.atlas .shelf-head,.atlas .interest-row{
   display:flex;align-items:center;justify-content:space-between;gap:1.5rem;flex-wrap:wrap
 }
@@ -675,7 +675,7 @@ body.atlas-inner{margin:0;background:var(--paper);max-width:none}
 .atlas-missing .row-body ul{list-style:none;padding:0;display:flex;gap:2rem;flex-wrap:wrap}
 .atlas-missing .row-body li{margin:0}
 .atlas-gallery main.atlas{background:var(--night);--fg:#fff;--soft:#d5e1e6;--quiet:#afc1c9;--edge:#ffffff35;--highlight:var(--amber);color:white;padding-bottom:var(--section)}
-.atlas-gallery .atlas-cover .cover-images::after{background:linear-gradient(180deg,#061724a6,transparent 55%,#081c29),linear-gradient(90deg,#031929db,transparent)}
+.atlas-gallery .atlas-cover .cover-images::after{background:linear-gradient(180deg,#061724a6,transparent 55%,var(--night)),linear-gradient(90deg,#031929db,transparent)}
 .atlas .album-shell{display:grid;grid-template-columns:auto auto;grid-template-areas:'tabs actions' 'photos photos' 'notes notes';gap:0 2rem}
 .atlas :is(.album-actions,.album-tabs){display:flex;gap:.9rem 1.7rem;align-items:center;padding:2rem 0;flex-wrap:wrap}
 .atlas .album-tabs{grid-area:tabs}
